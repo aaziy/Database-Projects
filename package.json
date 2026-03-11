@@ -1,0 +1,44 @@
+{
+  "name": "database-projects",
+  "version": "1.0.0",
+  "description": "Comprehensive database fundamentals, SQL queries, schema design, transactions, and optimization",
+  "main": "README.md",
+  "scripts": {
+    "init": "mysql -u root -p < schema.sql",
+    "load-data": "mysql -u root -p ecommerce < sample-data.sql",
+    "queries": "mysql -u root -p ecommerce < queries.sql",
+    "transactions": "mysql -u root -p ecommerce < transactions.sql",
+    "indexes": "mysql -u root -p ecommerce < indexing.sql"
+  },
+  "keywords": [
+    "database",
+    "sql",
+    "mysql",
+    "schema design",
+    "normalization",
+    "indexing",
+    "transactions",
+    "query optimization",
+    "e-commerce"
+  ],
+  "author": "Muhammad Aziq Rauf",
+  "email": "muhammadaaziq179@gmail.com",
+  "GitHub": "https://github.com/aaziy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aaziy/Database-Projects.git"
+  },
+  "files": [
+    "README.md",
+    "schema.sql",
+    "sample-data.sql",
+    "queries.sql",
+    "transactions.sql",
+    "indexing.sql"
+  ],
+  "database": {
+    "type": "MySQL",
+    "version": "8.0+"
+  }
+}
